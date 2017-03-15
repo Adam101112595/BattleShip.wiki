@@ -1,1 +1,2 @@
-X gose here
+The game begins with two players setting up their 10x10 board with 5 differently sized battle ships fitted to the grid.
+These ships cannot be placed diagonally and must be place vertically or horizontally.
