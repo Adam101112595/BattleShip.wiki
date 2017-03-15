@@ -1,4 +1,4 @@
-**BattleShip Game:**
+## **BattleShip Game:**
 
 Members:
 
