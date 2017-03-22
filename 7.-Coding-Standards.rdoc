@@ -1,4 +1,4 @@
-# Coding Standards for C#
+``# Coding Standards for C#
 
 ### DO - PascalCasing
 Use for class names and methods
@@ -29,10 +29,12 @@ const string STRINGNAME = "name";
 ### DO NOT - Underscores
 for identifiers, private static variables are the only exception
 
-`//Bad Example
+`//Bad Example:
 public string name_here
 `
-`//Exception Example
+
+
+`//Exception Example:
 private string _nameHere
 `
 
