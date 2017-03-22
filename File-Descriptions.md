@@ -2,9 +2,9 @@
 
 ## Battleships/src
 
-DeploymentController.vb
+**DeploymentController.vb**
 
-	Manages the interactions at the end of the game
+-- Manages the interactions at the end of the game
 -	Draw endgame screen (show win/lose)
 -	Handle user input
 
