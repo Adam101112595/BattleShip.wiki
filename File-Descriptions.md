@@ -17,7 +17,7 @@ Manages the input during gameplay
 Game Loop that creates the game and calls load and unload game resources
 -Music, the screen
 
-**GameController.vb*
+**GameController.vb**
 Controls game, manage user input and display the games current state
 - Returns game state, indicating what is being displayed
 - You can start game
