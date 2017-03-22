@@ -3,9 +3,11 @@
 ## Battleships/src
 
 DeploymentController.vb
+
 	Manages the interactions at the end of the game
 -	Draw endgame screen (show win/lose)
 -	Handle user input
+
 DiscoveryController.vb 
 	Manages the input during gameplay
 -	Clicking mouse will attack locations
