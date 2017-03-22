@@ -1,1 +1,1 @@
--
+- There needs to be a more elaborate scoring system in the game i.e. a way a player can earn more points for consecutively hitting an opponent etc. 
