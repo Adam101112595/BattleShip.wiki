@@ -1,0 +1,14 @@
+- Menu to select from different options i.e. settings, scores etc.
+- Quit button from title screen closes the game
+- Scores button opens score list
+- Setup button opens difficulty options i.e. easy, medium, hard
+- Play button leads to placement of ships
+- Clicking on a ship highlights it and allows you to move it on the grid (placement is off by 4, however.)
+- can click arrow keys at the top of the grid to move selected ship (placement is still off, and the up arrow only works once)
+- Clicking the refresh arrow at the top of the grid randomizes the positions of the ships on the grid
+- Clicking play starts the game 
+- Upon starting the game, clicking a space on the grid either results in it becoming red or blue for a hit or miss respectively
+- A message is displayed underneath the grid detailing whether it was a miss or hit
+- Scoring a hit results in the player being allowed to take another shot
+- If you land enough hits on an enemy ship, a message is displayed below saying the ship has been destroyed
+- On the left hand side of the board, a counter is displayed tallying the amount of hits, misses and total shots for the game
