@@ -12,4 +12,8 @@ so that it can be returned to" - GameController.vb, line 302 - 303
 # Issues in Converted code
 ## FixMe
 * IseaGrid - Height width are not readonly
+* IseaGrid - Event Handler Changed
+* IseaGrid - Property Item
+* IseaGrid - HitTile
+
 
