@@ -15,7 +15,7 @@ so that it can be returned to" - GameController.vb, line 302 - 303
 * IseaGrid - Event Handler Changed
 * IseaGrid - Property Item
 * IseaGrid - HitTile
-_* Resources - PlaySwinGameIntro_
+*_ Resources - PlaySwinGameIntro_
 
 ## Comments Needed
 * High score Controller - LoadScores
