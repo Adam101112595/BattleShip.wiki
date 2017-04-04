@@ -7,3 +7,9 @@ so that it can be returned to" - GameController.vb, line 302 - 303
 
 "Read the user's name for their highsSwinGame" - HighScoreController.vb, line 143
 
+
+
+# Issues in Converted code
+## FixMe
+* IseaGrid - Height width are not readonly
+
