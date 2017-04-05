@@ -17,7 +17,4 @@ so that it can be returned to" - GameController.vb, line 302 - 303
 * IseaGrid - HitTile
 *_ Resources - PlaySwinGameIntro_
 
-## Comments Needed
-* High score Controller - LoadScores
-* Player.cs - Whole File
-* Tile.cs - Shoot
+
