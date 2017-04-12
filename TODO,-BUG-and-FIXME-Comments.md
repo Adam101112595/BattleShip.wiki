@@ -12,10 +12,10 @@ siren.wav missing from resources
 # Issues in Converted code
 ## FixMe
 
--* IseaGrid - Height width are not readonly
--* IseaGrid - Event Handler Changed
--* IseaGrid - Property Item
--* IseaGrid - HitTile
+- * IseaGrid - Height width are not readonly
+- * IseaGrid - Event Handler Changed
+- * IseaGrid - Property Item
+- * IseaGrid - HitTile
 
 *_ Resources - PlaySwinGameIntro_
 
