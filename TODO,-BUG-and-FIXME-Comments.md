@@ -7,12 +7,12 @@ so that it can be returned to" - GameController.vb, line 302 - 303
 
 "Read the user's name for their highsSwinGame" - HighScoreController.vb, line 143
 
-+ siren.wav missing from resources
++ siren.wav missing from resources (fixed)
 
 # Issues in Converted code
-## FixMe
+## FixMe (fixed)
 
-*_ Resources - PlaySwinGameIntro_
+*_ Resources - PlaySwinGameIntro_ 
 
 ## TODO
-- Easy AI (Zac Agius)
+- Easy AI (Zac Agius) (implemented)
